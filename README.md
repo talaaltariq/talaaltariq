@@ -1,5 +1,5 @@
 <div data-importer="image" align="center">
-  <img data-importer="image" height="161" src="https://res.cloudinary.com/dnf2nckf8/image/upload/v1785687647/1759418492105_1_hsbnux.jpg"  />
+  <img data-importer="image" height="200" src="https://res.cloudinary.com/dnf2nckf8/image/upload/v1785687647/1759418492105_1_hsbnux.jpg"  />
 </div>
 
 ###
